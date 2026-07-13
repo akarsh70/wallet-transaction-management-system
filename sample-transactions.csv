@@ -1,0 +1,6 @@
+reference,wallet_id,type,amount,status
+imp-0001,1,deposit,500.00,completed
+imp-0002,1,withdraw,120.50,completed
+imp-0003,1,deposit,1000.00,completed
+imp-0004,1,withdraw,75.25,completed
+imp-0005,1,deposit,320.00,completed
